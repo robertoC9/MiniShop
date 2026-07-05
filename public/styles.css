@@ -1,0 +1,175 @@
+/* MiniShop - estilos base */
+
+:root {
+  --bg: #ffffff;
+  --text: #222;
+  --muted: #555;
+  --border: #ddd;
+  --primary: #2b6cb0;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: #ffffff;
+}
+
+
+
+
+
+
+
+
+.site-header {
+  padding: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+
+.navbar a {
+  margin-right: 14px;
+  text-decoration: none;
+  font-weight: bold;
+  color: #f2f2f2;
+  text-shadow: 0 0 3px rgba(0,0,0,0.5);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #ffffff;
+  text-shadow: 0 0 4px rgba(0,0,0,0.6);
+}
+
+p, span, li, a, label {
+  color: #f2f2f2;
+  text-shadow: 0 0 3px rgba(0,0,0,0.5);
+}
+
+.card {
+  background: rgba(0,0,0,0.35);
+  backdrop-filter: blur(2px);
+  border-radius: 10px;
+  padding: 15px;
+}
+
+main {
+  padding: 20px;
+}
+
+@keyframes bounceCartoon {
+  0%   { transform: scale(1) translateY(0); }
+  20%  { transform: scale(1.15) translateY(-15px); }
+  40%  { transform: scale(0.9) translateY(5px); }
+  60%  { transform: scale(1.1) translateY(-8px); }
+  80%  { transform: scale(0.97) translateY(3px); }
+  100% { transform: scale(1) translateY(0); }
+}
+
+.card img {
+  transition: transform 0.3s ease;
+}
+
+.card img:hover {
+  animation: bounceCartoon 0.7s ease-out;
+}
+
+
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding: 14px 20px;
+  color: var(--muted);
+}
+
+.productos {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.producto {
+  border: 1px solid var(--border);
+  padding: 12px;
+  width: 220px;
+  border-radius: 8px;
+}
+
+.producto img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 6px;
+  background: #f5f5f5;
+}
+
+.stock {
+  color: green;
+  font-weight: bold;
+}
+
+.agotado {
+  color: red;
+  font-weight: bold;
+}
+
+.contact-form {
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+button {
+  padding: 10px;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(0.95);
+}
+
+
+.about-image {
+  max-width: 520px;
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 16px;
+}
+
+.titulo-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-about {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+
+
+
+body {
+  background-image: url('/images/fondo.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+}
+
+
+
+
+

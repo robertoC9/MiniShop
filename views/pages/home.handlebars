@@ -1,0 +1,25 @@
+<section class="home">
+  <h1 class="titulo-logo">
+    <img src="/images/about.jpg" alt="MiniShop Logo" class="logo-about">
+    {{mayusculas tienda}}
+  </h1>
+
+  <p class="bienvenida">{{bienvenida}}</p>
+
+  <div class="productos">
+    {{#each productos}}
+      <article class="producto">
+        <img src="{{imagen}}" alt="{{nombre}}" />
+        <h3>{{nombre}}</h3>
+        <p class="precio">Precio: ${{precio}}</p>
+
+        {{#if disponible}}
+          <p class="stock">En stock</p>
+        {{else}}
+          <p class="agotado">Agotado</p>
+        {{/if}}
+      </article>
+    {{/each}}
+  </div>
+</section>
+
